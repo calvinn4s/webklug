@@ -797,8 +797,7 @@
 
     <!-- 🦶 Footer -->
     <footer class="footer">
-        <p>Copyright © 2020 - Inaklug Indonesia | 
-        <a href="#">Hak cipta dilindungi undang-undang By - Ryno</a></p>
+        <p>Copyright © 2020 - Inaklug Indonesia </p>
     </footer>
 
     @stack('scripts')
